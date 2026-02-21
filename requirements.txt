@@ -1,0 +1,21 @@
+# Core dependencies
+streamlit==1.28.1
+pandas==2.0.3
+numpy==1.24.3
+plotly==5.17.0
+
+# AI/ML
+scikit-learn==1.3.0
+google-generativeai==0.3.0  # For Gemini (free)
+# openai==0.28.0  # Uncomment if using OpenAI
+
+# Excel handling
+openpyxl==3.1.2
+xlsxwriter==3.1.2
+
+# Utilities
+python-dotenv==1.0.0
+pytz==2023.3
+
+# For better performance
+pillow==10.0.0
